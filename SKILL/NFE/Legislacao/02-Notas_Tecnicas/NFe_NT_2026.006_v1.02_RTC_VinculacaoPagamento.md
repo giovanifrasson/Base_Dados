@@ -2,8 +2,8 @@
 # Consumo – Vinculação com a
 # Transação de Pagamento do DF-e
 
-## Nota Técnica 2026.006 - Versão 1.01
-## Outubro de 2026
+## Nota Técnica 2026.006 - Versão 1.02
+## Novembro de 2026
 
 ---
 
@@ -42,6 +42,7 @@ relacionadas.
 Criação do Evento de Informações da Vinculação da Transação de
 Pagamento do DF-e (110300).
 **1.01 Alteração das datas de implantação em Homologação e Produção Até 26/10/2026 16/11/2026**
+**1.02 Alteração da data de implantação em Produção - 14/12/2026**
 
 A implantação do split payment está prevista para ocorrer a partir de 2027. Dessa forma, os
 campos mencionados nesta Nota Técnica têm caráter preparatório e visam permitir que os

@@ -22,7 +22,7 @@ Texto consolidado, com as alteracoes e as datas de efeitos. Atualizado pela roti
 | 22/26 | Altera o Ajuste SINIEF nº 38, de 5 de dezembro de 2025, que institui a Nota Fiscal eletrônica do Gás, modelo 76, e o Documento Auxiliar da Nota Fiscal eletrônic |  | `AJ_022_26.md` |
 | 21/26 | Altera o Ajuste SINIEF nº 9, de 7 de abril de 2022, que institui o Provedor de Assinatura e Autorização de Documentos Fiscais Eletrônicos - PAA, com a finalidad |  | `AJ_021_26.md` |
 | 20/26 | Altera o Ajuste SINIEF nº 49, de 5 de dezembro de 2025, que dispõe sobre a emissão de documentos fiscais nas operações e prestações que especifica. |  | `AJ_020_26.md` |
-| 19/26 | Concede tratamento diferenciado às operações de circulação e prestações de serviço de transporte de gás natural e biometano por meio de gasoduto. |  | `AJ_019_26.md` |
+| 19/26 | Alterado pelo Ajuste SINIEF | 45/26 | `AJ_019_26.md` |
 | 17/26 | Altera o Ajuste SINIEF nº 15, de 30 de julho de 2020, que dispõe sobre os procedimentos relativos às remessas, internas ou interestaduais, de bens do ativo imob |  | `AJ_017_26.md` |
 | 16/26 | Altera o Ajuste SINIEF nº 38, de 5 de dezembro de 2025, que institui a Nota Fiscal eletrônica do Gás, modelo 76, e o Documento Auxiliar da Nota Fiscal eletrônic |  | `AJ_016_26.md` |
 | 15/26 | Altera o Ajuste SINIEF nº 49, de 5 de dezembro de 2025, que dispõe sobre a emissão de documentos fiscais nas operações e prestações que especifica. |  | `AJ_015_26.md` |
@@ -71,7 +71,7 @@ Texto consolidado, com as alteracoes e as datas de efeitos. Atualizado pela roti
 | 19/24 | Altera o Ajuste SINIEF nº 19, de 9 de dezembro de 2016, que institui a Nota Fiscal de Consumidor Eletrônica, modelo 65, e o Documento Auxiliar da Nota Fiscal de |  | `AJ_019_24.md` |
 | 17/24 | Altera o Ajuste SINIEF nº 9, de 25 de outubro de 2007, que institui o Conhecimento de Transporte Eletrônico e o Documento Auxiliar do Conhecimento de Transporte |  | `AJ_017_24.md` |
 | 14/24 | Alterado pelo Ajuste SINIFE |  | `AJ_014_24.md` |
-| 13/24 | Alterado pelos Ajustes SINIEF | 15/25, 6/26 | `AJ_013_24.md` |
+| 13/24 | Alterado pelos Ajustes SINIEF | 15/25, 42/26, 6/26 | `AJ_013_24.md` |
 | 10/24 | Altera o Ajuste SINIEF nº 10/22, que estabelece a obrigatoriedade da utilização da Nota Fiscal Eletrônica - NF-e - em substituição à Nota Fiscal, modelo 4. |  | `AJ_010_24.md` |
 | 9/24 | Dispensa a emissão de documento fiscal na operação e na prestação de serviço de transporte relativa à remessa de mercadorias doadas para assistência a vítimas d |  | `AJ_009_24.md` |
 | 8/24 | Altera o Ajuste SINIEF nº 22/21, que disciplina procedimentos relativos à emissão de documentos fiscais e à regularização das diferenças de preço ou quantidade  |  | `AJ_008_24.md` |
@@ -109,8 +109,8 @@ Texto consolidado, com as alteracoes e as datas de efeitos. Atualizado pela roti
 | 10/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. | 01/24, 10/24, 13/23, 27/24, 53/22 | `AJ_010_22.md` |
 | 9/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. | 111/22, 21/26, 45/22, 46/25, 47/23, 55/22 | `AJ_009_22.md` |
 | 8/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. |  | `AJ_008_22.md` |
-| 7/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. | 05/23, 07/24, 176/24, 25/25, 26/23, 28/22, 34/24, 37/25, 39/26, 49/23, 7/26 | `AJ_007_22.md` |
+| 7/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. | 05/23, 07/24, 176/24, 25/25, 26/23, 28/22, 34/24, 37/25, 39/26, 44/26, 49/23, 7/26 | `AJ_007_22.md` |
 | 4/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22. |  | `AJ_004_22.md` |
 | 3/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 5, de 08.03.22 | 29/23, 41/22 | `AJ_003_22.md` |
 | 2/22 | Dispensada AIR, conforme Nota Técnica Ascif/Gab/RFB nº 3, de 15.02.22. |  | `AJ_002_22.md` |
-| 07/05 | Institui a Nota Fiscal Eletrônica e o Documento Auxiliar da Nota Fiscal Eletrônica. | 01/20, 02/21, 02/22, 04/25, 05/24, 1/18, 1/26, 10/20, 10/26, 11/22, 11/26, 12/17, 12/25, 13/25, 13/26, 14/18, 14/19, 14/26, 15/17, 16/18, 17/22, 19/21, 21/20, 22/19, 24/21, 25/26, 26/20, 28/25, 29/25, 29/26, 3/23, 32/25, 33/19, 33/20, 33/22, 33/25, 37/23, 38/21, 4/19, 40/26, 41/25, 43/22, 43/23, 44/20, 44/25, 45/25, 49/25, 5/17, 5/18, 58/22, 7/17, 9/17 | `AJ_007_05.md` |
+| 07/05 | Institui a Nota Fiscal Eletrônica e o Documento Auxiliar da Nota Fiscal Eletrônica. | 01/20, 02/21, 02/22, 04/25, 05/24, 1/18, 1/26, 10/20, 10/26, 11/22, 11/26, 12/17, 12/25, 13/25, 13/26, 14/18, 14/19, 14/26, 15/17, 16/18, 17/22, 19/21, 21/20, 22/19, 24/21, 25/26, 26/20, 28/25, 29/25, 29/26, 3/23, 32/25, 33/19, 33/20, 33/22, 33/25, 37/23, 38/21, 4/19, 40/26, 41/25, 41/26, 43/22, 43/23, 44/20, 44/25, 45/25, 49/25, 5/17, 5/18, 58/22, 7/17, 9/17 | `AJ_007_05.md` |

@@ -20,6 +20,7 @@ URL bruta: `https://raw.githubusercontent.com/giovanifrasson/Base_Dados/main/SKI
 | ------> Anexo III - Manual de Contingência - NF-e | `Anexo_III_-_Manual_de_Contingencia_-_NF-e.md` |
 | ------> Anexo IV - Manual de Contingência - NFC-e | `Anexo_IV_-_Manual_de_Contingencia_-_NFC-e.md` |
 | Manual de Contingência da NF-e - Versão 1.01 | `ManualContingencia.md` |
+| Manual de especificações técnicas do DANFE_NFC-e e Qr_Code Versão 6.1 | `Manual_DANFE_NFCe_Proposta_IBS_CBS_IS_v6.1.md` |
 | Manual de Boas Práticas no desenvolvimento de emissor de NFC-e - BP 2018.001 - versão 1.0 | `Manual_de_Boas_Praticas_NFC-e_-_BP_2018.001_-_versao_1_0.md` |
 | Manual de Orientação ao Contribuinte - MOC - versão 7.0 - NF-e e NFC-e | `Manual_de_Orientacao_ao_Contribuinte_-_MOC_-_versao_7.0_-_NF-e_e_NFC-e.md` |
 | Manual de Especificações da Contingência Offline para NFC-e - versão 2.0 | `Manual_de_especificacoes_tecnicas_da_Contingencia_Off-line_versao_2.0.md` |
@@ -33,11 +34,9 @@ URL bruta: `https://raw.githubusercontent.com/giovanifrasson/Base_Dados/main/SKI
 | Nota Técnica Conjunta 2025.001 - Publicada em 08/05/2025 | `DFe_NTCJ_2025.001_CNPJ_Alfa_v1.00.md` |
 | Nota Técnica NT2023.002_v1.02 - Publicada em 27/10/2026 | `NFe_NT2023.002_v1.02.md` |
 | Nota Técnica 2026.007 v1.11 - Publicada em 30/10/2026 | `NFe_NT2026.007_v1.11_-_Emissao_NF-e_sem_IE.md` |
-| Nota Técnica 2025.002 v1.53 - Publicada em 30/10/2026 | `NFe_NT_2025.002_v1.53_RTC_NF-e_IBS_CBS_IS.md` |
-| Nota Técnica 2026.005 v1.00 - Publicada em 30/10/2026 | `NFe_NT_2026.005_v1.00_RTC_SimplesNacional.md` |
-| Nota Técnica 2026.006 v1.01 - Publicada em 30/10/2026 | `NFe_NT_2026.006_v1.01_RTC_VinculacaoPagamento.md` |
-| Nota Técnica 2026.008 v1.01 - Publicada em 30/10/2026 | `NFe_NT_2026.008_v1.01_RTC_ValorLiquido.md` |
-| Nota Técnica 2026.010 v.1.00 - Publicada em 01/10/2026 | `NFe_NT_2026.010_v1_00_DANFE_RTC.md` |
+| Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026 | `NFe_NT_2026.005_v1.01_RTC_SimplesNacional.md` |
+| Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026 | `NFe_NT_2026.006_v1.02_RTC_VinculacaoPagamento.md` |
+| Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026 | `NFe_NT_2026.008_v1.02_RTC_ValorLiquido.md` |
 | Nota Técnica NFC-e 2014.001 - Publicada em 20/08/2014 | `NT-NFCe_2014.001.md` |
 | Nota Técnica 2012.003 - Publicada em 01/11/2012 | `NT2012.003d.md` |
 | Nota Técnica 2012.004 - Publicada em 09/05/2013 | `NT2012.004_v1.2_NFCe.md` |
@@ -78,6 +77,7 @@ URL bruta: `https://raw.githubusercontent.com/giovanifrasson/Base_Dados/main/SKI
 | Nota Técnica 2024.001 v.1.20 - Publicada em 29/08/2024 | `NT2024_001_v1_20.md` |
 | Nota Técnica 2025.001. v.1.03 - Corrigido - Publicada em 29/09/2025 | `NT2025.001_v1.03_-_NFCe_qrCode_v3_corrigido.md` |
 | Nota Técnica 2026.009 v.1.00 - Publicada em 09/09/2026 | `NT2026.009_v1.00_Alteracao_RV_CFOP.md` |
+| Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026 | `NT2026.010_v1_10_DANFE_MOD_55_RTC.md` |
 | Nota Técnica 2012.002 - Publicada em 24/09/2012 | `NT_2012_002.md` |
 | Nota Técnica 2013.007 - v.1.03 - Publicada em 16/09/2014 | `NT_2013_007_v1.03_SVC.md` |
 | Nota Técnica 2014.001 v.1.41 - Publicada em 04/08/2026 | `NT_2014_001_v1.41_-_Evento_EPEC.md` |
@@ -95,10 +95,13 @@ URL bruta: `https://raw.githubusercontent.com/giovanifrasson/Base_Dados/main/SKI
 | Nota Técnica 2021.001 - v.1.01 - Publicada em 06/07/2022 | `NT_2021_001_v1.01_Evento_Comprovante_Entrega_NFe.md` |
 | Nota Técnica 2023.003 v.1.40 - Publicada em 25/09/2026 | `NT_2023.003_v1.40_CFOP_NFCe.md` |
 | Nota Técnica 2024.003 v.1.10 - Publicada em 11/05/2026 | `NT_2024.003-_Produtos_AGRO_NF-e_-_v_1.10_Rev.md` |
+| Nota Técnica 2025.002 v.1.61 - Publicada em 09/12/2026 | `NT_2025.002_v1.61_RTC.md` |
 | Nota Técnica 2026.001 v.1.02b - Publicada em 31/07/2026 | `NT_2026.001_v1.02b_-_PAA_NFe.md` |
 | Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026 | `NT_2026.002_v1.11_DANFE_Simpl_Tp2_Emi_Offline_Autoriz_Alerta.md` |
 | Nota Técnica 2026.003 v.1.00 - Publicada em 25/05/2026 | `NT_2026.003_v1.00_-_DANFE_Simplificado_Tipo_2.md` |
 | Nota Técnica 2026.004 v.1.01 - Publicada em 08/06/2026 | `NT_2026.004_v1.01_AlteraSchemaNFCeNFeCNPJAlfa.md` |
+| Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026 | `NT_2026.011.v_1_0_Eventos_RTC.md` |
+| Nota Técnica 2026.013 v.1.00 - Publicada em 18/12/2026 | `NT_2026.013_v.1.00_-_IS.md` |
 
 ## 03-Informes_Tecnicos
 
@@ -116,6 +119,7 @@ URL bruta: `https://raw.githubusercontent.com/giovanifrasson/Base_Dados/main/SKI
 | Informe Técnico 2025.004 v.1.20 - Publicado em 25/08/2026 | `IT_2025.004_v.1.20_-_Tabela_de_Indice.md` |
 | Informe Técnico 2026.001 v.1.01 - meios de pagamento - Publicado em 25/08/2026 | `IT_2026.001_v.1.01_-_Tabelas_de_Meios.md` |
 | Informe Técnico 2026.002 v.1.00 - Publicado em 12/05/2026 | `IT_2026.002_v.1.00_-_Tabela_de_Aliquotas_da_CBS.md` |
+| Informe Técnico 2026.004 v1.00 - Publicado em 18/12/2026 | `IT_2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.md` |
 | Informe Técnico 2026.003 v1.00 - Publicado em 30/10/2026 | `NFeABI_Informe_Tecnico_NFe_ABI_2026.003_-_v1.md` |
 
 ## 05-Tabelas_de_apoio

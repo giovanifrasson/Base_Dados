@@ -1,8 +1,8 @@
 ﻿# Reforma Tributária do
 # Consumo – Simples Nacional
 
-## Nota Técnica 2026.005 - Versão 1.00
-## Outubro de 2026
+## Nota Técnica 2026.005 - Versão 1.01
+## Novembro de 2026
 
 ---
 
@@ -44,6 +44,8 @@ Página 2 / 12
 
 **1.00 10/2026 Criação de campos relacionados a tributação do Simples Nacional**
 
+**1.01 11/2026 Alteração da data de implantação em Produção**
+
 ## Histórico de Alterações / Cronograma
 
 **Versão Histórico de atualizações Implantação Implantação**
@@ -52,6 +54,8 @@ Página 2 / 12
 **1.00 Criação de campos relacionados a tributação do Simples Nacional Até 26/10/2026 16/11/2026**
 **1.00 Criação do Evento Tributação do Simples Nacional Implementação Implementação**
 **Futura Futura**
+**1.01 Alteração da data de implantação em Produção dos campos relacionados a - 14/12/2026**
+tributação do Simples Nacional
 
 Página 3 / 12
 

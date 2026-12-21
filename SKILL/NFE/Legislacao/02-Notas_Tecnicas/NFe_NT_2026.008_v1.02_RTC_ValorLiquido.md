@@ -1,8 +1,8 @@
 ﻿# Reforma Tributária do
 # Consumo – Valor Líquido
 
-## Nota Técnica 2026.008 - Versão 1.01
-## Outubro de 2026
+## Nota Técnica 2026.008 - Versão 1.02
+## Novembro de 2026
 
 ---
 
@@ -54,6 +54,8 @@ W01a-10, W01a-20.
 IBS e CBS”.
 **1.01 - Regras de validação alteradas: VB01-10, VB01-20. Implementação Implementação**
 **Futura Futura**
+**1.02 Alteração da data de implantação em Produção - 14/12/2026**
+(exceto RV NB01-30, VB01-10 e VB01-20)
 
 **Página 3 / 8**
 
